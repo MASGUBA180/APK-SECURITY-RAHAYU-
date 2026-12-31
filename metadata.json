@@ -1,0 +1,6 @@
+{
+  "name": "Jadwalku Security",
+  "description": "Aplikasi jadwal shift security otomatis 2 pagi depan-belakang, 2 malam, 1 hari libur dengan kalender interaktif, pengingat otomatis, dan struktur organisasi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

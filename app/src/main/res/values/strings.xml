@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">Jadwalku Security</string>
+    <string name="notif_channel_name">Pengingat Shift Security</string>
+    <string name="notif_channel_desc">Notifikasi otomatis sebelum shift pagi atau malam dimulai agar tidak terlewat.</string>
+    <string name="nav_board">Board</string>
+    <string name="nav_calendar">Kalender</string>
+    <string name="nav_stor">STOR</string>
+    <string name="nav_org">Tim</string>
+    <string name="nav_trusted">Kontrol</string>
+    <string name="content_desc_hero">Ilustrasi pos komando keamanan Jadwalku Security</string>
+    <string name="content_desc_shield">Ikon perisai Jadwalku Security</string>
+</resources>
